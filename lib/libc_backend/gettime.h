@@ -18,7 +18,7 @@
 #include <l4/re/env.h>
 #include <l4/sys/l4int.h>
 
-#if defined(ARCH_x86) || defined(ARCH_amd64)
+#if defined(__i386__) || defined(__x86_64__)
 #include <l4/util/rdtsc.h>
 
 static inline void libc_backend_rtc_init(void)

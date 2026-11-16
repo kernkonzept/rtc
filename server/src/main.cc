@@ -14,7 +14,7 @@
  */
 
 #include <l4/rtc/rtc>
-#if defined ARCH_x86 || defined ARCH_amd64
+#if defined(__i386__) || defined(__x86_64__)
 #include <l4/util/rdtsc.h>
 #endif
 #include <l4/re/env>
